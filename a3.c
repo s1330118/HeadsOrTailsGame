@@ -25,10 +25,10 @@
     }
 
     if (heads > tails) {
-      printf("You won\n");
-  } else {
-      printf("You lost\n");
-  }
+      printf("%s won!\n", name);
+    } else {
+      printf("%s lost!\n", name);
+    }
 
 
     printf("Heads: %d, Tails: %d\n", heads, tails);
