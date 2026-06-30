@@ -9,7 +9,13 @@
 
     printf("Tossing a coin...\n");
 
-    srand((unsigned int)time(NULL));
+  char name[100];
+
+  printf("Who are you? \n> ");
+  scanf("%99s", name);
+  printf("Hello, %s!\n", name);
+
+  srand((unsigned int)time(NULL));
 
     for ( i = 0; i < 3; i++ ) {
       coin = rand() % 2;
